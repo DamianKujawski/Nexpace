@@ -107,7 +107,7 @@ Nexpace in the presentation videos featured on the ONEJRA website:
 
 ### Full License
 
-The complete license terms are available in the [`LICENSE`](LICENSE) file.
+The complete license terms are available in the [`LICENSE`](https://github.com/Onejra-net/Nexpace/blob/main/LICENSE.md) file.
 
 ## Author
 
